@@ -1,0 +1,24 @@
+# 运行数据与依赖，永不入库
+node_modules/
+.pnpm-store/
+*.log
+
+# 本机密钥与凭据
+.env
+.env.*
+.credentials.yaml
+.secret.key
+
+# 本机运行期数据
+sessions/
+attachments/
+storages/
+spill/
+cache/
+*.db
+*.db-shm
+*.db-wal
+
+# 备份文件
+*.bak
+*.bak-*

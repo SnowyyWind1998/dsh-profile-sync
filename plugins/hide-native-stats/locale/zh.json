@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "隐藏原生输入框统计",
+    "description": "隐藏聊天输入框上方的原生 activity / usage 两个统计胶囊，只保留 cost-meter 的用量读数。",
+    "detail": "docs/DETAIL.md"
+  }
+}

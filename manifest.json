@@ -1,0 +1,185 @@
+{
+    "schema":  "dsh-profile-sync/v1",
+    "exportedAt":  "2026-11-16T11:20:47+08:00",
+    "exportedFrom":  {
+                         "os":  "Windows 11",
+                         "dshVersion":  "0.2.2-rc.3",
+                         "profile":  "desktop",
+                         "node":  "26.13.1",
+                         "pnpm":  "global (PATH)"
+                     },
+    "profile":  {
+                    "files":  [
+                                  "profile/cordis.patch.yml",
+                                  "profile/package.json",
+                                  "profile/pnpm-lock.yaml",
+                                  "profile/pnpm-workspace.yaml"
+                              ],
+                    "notes":  "package.json 与 pnpm-lock.yaml 中含本机绝对路径（@local/hide-native-stats 的 link: 与 dsh-soul 的 file:），已在仓库中用 __HOME__ 占位，scripts/setup.ps1 会自动改写成目标机路径。"
+                },
+    "bundles":  {
+                    "enabled":  [
+                                    {
+                                        "name":  "@deepseek-ai/dsh-base",
+                                        "version":  "0.2.2-rc.3",
+                                        "source":  "builtin",
+                                        "note":  "随 DSH 安装包，不在 profile 依赖中"
+                                    },
+                                    {
+                                        "name":  "@deepseek-ai/dsh-web-app",
+                                        "version":  "0.2.2-rc.3",
+                                        "source":  "builtin",
+                                        "note":  "随 DSH 安装包，不在 profile 依赖中"
+                                    },
+                                    {
+                                        "name":  "dsh-background-by-model",
+                                        "version":  "0.12.4",
+                                        "source":  "npm"
+                                    },
+                                    {
+                                        "name":  "dsh-context",
+                                        "version":  "0.84.1",
+                                        "source":  "npm"
+                                    },
+                                    {
+                                        "name":  "dshmarket",
+                                        "version":  "1.73.19",
+                                        "source":  "npm",
+                                        "note":  "可视化插件市场"
+                                    },
+                                    {
+                                        "name":  "dsh-better-sidebar",
+                                        "version":  "0.32.1",
+                                        "source":  "npm"
+                                    },
+                                    {
+                                        "name":  "@local/hide-native-stats",
+                                        "version":  "1.0.0",
+                                        "source":  "local-link",
+                                        "note":  "源码见 plugins/hide-native-stats"
+                                    },
+                                    {
+                                        "name":  "dsh-windows-mcp",
+                                        "version":  "0.2.10",
+                                        "source":  "npm"
+                                    },
+                                    {
+                                        "name":  "@linxin666/dsh-client-ui-skill-explorer",
+                                        "version":  "0.4.18",
+                                        "source":  "npm"
+                                    },
+                                    {
+                                        "name":  "dsh-soul",
+                                        "version":  "2.1.0",
+                                        "source":  "local-tarball",
+                                        "note":  "tarball 见 tarballs/dsh-soul-2.1.0.tgz"
+                                    },
+                                    {
+                                        "name":  "@nanmicoder/dsh-agent-teams",
+                                        "version":  "0.1.30",
+                                        "source":  "npm"
+                                    },
+                                    {
+                                        "name":  "dsh-cost-meter",
+                                        "version":  "1.9.65",
+                                        "source":  "npm"
+                                    },
+                                    {
+                                        "name":  "dsh-ego-browser",
+                                        "version":  "0.9.14",
+                                        "source":  "npm"
+                                    },
+                                    {
+                                        "name":  "@perrylink/dsh-github",
+                                        "version":  "0.7.34",
+                                        "source":  "npm"
+                                    }
+                                ],
+                    "installedDisabled":  [
+                                              {
+                                                  "name":  "billion-context",
+                                                  "version":  "0.1.215",
+                                                  "reason":  "已停用，未写入 dsh.profile.bundles"
+                                              },
+                                              {
+                                                  "name":  "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+                                                  "version":  "0.2.1-alpha.4",
+                                                  "reason":  "仅作为依赖存在，未启用"
+                                              }
+                                          ]
+                },
+    "skills":  [
+                   {
+                       "name":  "defuddle",
+                       "commit":  "398127",
+                       "upstream":  "obsidianmd/obsidian-skills",
+                       "path":  "plugins/obsidian/skills/defuddle"
+                   },
+                   {
+                       "name":  "find-skills",
+                       "commit":  "b716f9",
+                       "upstream":  "vercel-labs/skills",
+                       "path":  "skills/find-skills"
+                   },
+                   {
+                       "name":  "json-canvas",
+                       "commit":  "398127",
+                       "upstream":  "obsidianmd/obsidian-skills",
+                       "path":  "plugins/obsidian/skills/json-canvas"
+                   },
+                   {
+                       "name":  "knap",
+                       "commit":  "398127",
+                       "upstream":  "obsidianmd/obsidian-skills",
+                       "path":  "plugins/obsidian/skills/knap"
+                   },
+                   {
+                       "name":  "obsidian-bases",
+                       "commit":  "398127",
+                       "upstream":  "obsidianmd/obsidian-skills",
+                       "path":  "plugins/obsidian/skills/obsidian-bases"
+                   },
+                   {
+                       "name":  "obsidian-cli",
+                       "commit":  "398127",
+                       "upstream":  "obsidianmd/obsidian-skills",
+                       "path":  "plugins/obsidian/skills/obsidian-cli"
+                   },
+                   {
+                       "name":  "obsidian-headless",
+                       "commit":  "398127",
+                       "upstream":  "obsidianmd/obsidian-skills",
+                       "path":  "plugins/obsidian/skills/obsidian-headless"
+                   },
+                   {
+                       "name":  "obsidian-markdown",
+                       "commit":  "398127",
+                       "upstream":  "obsidianmd/obsidian-skills",
+                       "path":  "plugins/obsidian/skills/obsidian-markdown"
+                   }
+               ],
+    "skillsNotDeployed":  [
+                              {
+                                  "name":  "manage-skills",
+                                  "upstream":  "xingkongliang/skills-manager",
+                                  "note":  "仅部署到 WorkBuddy，未部署到 DSH，故未打包"
+                              }
+                          ],
+    "builtinSkills":  {
+                          "note":  "随 DSH 版本自带，无需同步",
+                          "names":  [
+                                        "dsh-doc",
+                                        "diagnose-windows-sandbox-acl",
+                                        "office",
+                                        "office-docx",
+                                        "office-pptx",
+                                        "office-xlsx"
+                                    ]
+                      },
+    "excluded":  [
+                     "node_modules/ (374 MB，pnpm install 重建)",
+                     ".credentials.yaml / .env (密钥)",
+                     "sessions / attachments / storages / logs (本机运行数据)",
+                     ".skills-manager 数据库与元数据"
+                 ]
+}

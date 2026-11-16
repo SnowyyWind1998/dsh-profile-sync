@@ -1,0 +1,40 @@
+{
+  "name": "dsh-profile-desktop",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/dsh-experimental-plugin-market-bundle": "0.2.1-alpha.4",
+    "@linxin666/dsh-client-ui-skill-explorer": "0.4.18",
+    "@local/hide-native-stats": "link:__HOME__/Documents/deepseek-harness/default-workspace/plugins/hide-native-stats",
+    "@nanmicoder/dsh-agent-teams": "0.1.30",
+    "@perrylink/dsh-github": "0.7.34",
+    "billion-context": "0.1.215",
+    "dsh-background-by-model": "^0.12.4",
+    "dsh-better-sidebar": "^0.32.1",
+    "dsh-context": "^0.84.1",
+    "dsh-cost-meter": "1.9.65",
+    "dsh-ego-browser": "^0.9.14",
+    "dsh-soul": "file:__HOME__/.dsh/tarballs/dsh-soul-2.1.0.tgz",
+    "dsh-windows-mcp": "0.2.10",
+    "dshmarket": "^1.73.19"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "dsh-background-by-model",
+        "dsh-context",
+        "dshmarket",
+        "dsh-better-sidebar",
+        "@local/hide-native-stats",
+        "dsh-windows-mcp",
+        "@linxin666/dsh-client-ui-skill-explorer",
+        "dsh-soul",
+        "@nanmicoder/dsh-agent-teams",
+        "dsh-cost-meter",
+        "dsh-ego-browser",
+        "@perrylink/dsh-github"
+      ]
+    }
+  }
+}

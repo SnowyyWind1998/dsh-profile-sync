@@ -1,0 +1,70 @@
+# Your patch layer for this dsh profile, applied after every bundle layer:
+# a top-level YAML array of loader patch entries (id-targeted config
+# overrides, disables, and insert lists; `!!js` expressions allowed).
+- id: agent-default-model
+  name: "@deepseek-ai/dsh-agent-default-model"
+  config:
+    provider: deepseek-account
+    model: deepseek-flash
+- id: ui-settings-account
+  name: "@deepseek-ai/dsh-client-ui-settings-account"
+  config:
+    version: 1
+    step: done
+    purpose: null
+    process: standard
+    completion: skipped
+    usage: compact
+    developerTools: false
+- id: ui-chat
+  name: "@deepseek-ai/dsh-client-ui-chat"
+  config:
+    transcriptView: standard
+    performanceUsage: compact
+- id: ui-settings
+  name: "@deepseek-ai/dsh-client-ui-settings"
+  config:
+    enabled: false
+- id: llm-pi-ai
+  name: "@deepseek-ai/dsh-llm-pi-ai"
+  config:
+    providers:
+      kimi-coding:
+        apiKeyEnv: KIMI_CODING_API_KEY
+- id: ui-theme
+  name: "@deepseek-ai/dsh-client-ui-theme"
+  config:
+    preference: light
+- id: better-sidebar
+  name: dsh-better-sidebar
+  config:
+    agentOpenTools: true
+    tabsEnabled:
+      editor: true
+    guideOrder:
+      - dsh-better-sidebar:files::files
+      - "@deepseek-ai/dsh-client-ui-sidebar-terminal::new"
+      - dsh-context::dsh-context
+      - dsh-better-sidebar:git::git
+      - "@deepseek-ai/dsh-client-ui-sidebar-browser::new"
+      - dsh-better-sidebar:subagent::subagent
+      - dsh-better-sidebar:sidechat::sidechat
+      - dsh-ego-browser:watch::ego-watch
+    guideHidden:
+      dsh-context::dsh-context: true
+
+# >>> dsh-windows-mcp: bridge uses the installed Windows-MCP (machine written) >>>
+# Written by dsh-windows-mcp 0.2.10 at 2026-11-16T02:53:18.687Z.
+# A patch replaces the whole `config`, so the complete row is restated here.
+- id: windows-mcp-bridge
+  disabled: false
+  config:
+    serverName: windows
+    transport: stdio
+    command: '__HOME__\.dsh\dsh-windows-mcp\toolchain\0.8.8\windows-mcp\Scripts\windows-mcp.exe'
+    args: [serve, --exclude-tools, "App,PowerShell,FileSystem"]
+    toolCallTimeoutMs: 120000
+    failOnStartupError: false
+    reconnect: { enabled: true, initialDelayMs: 500, maxDelayMs: 30000, maxAttempts: 10 }
+    env: { ANONYMIZED_TELEMETRY: "false", WINDOWS_MCP_DISABLE_FLASH: "1", WINDOWS_MCP_SCREENSHOT_SCALE: "0.75" }
+# <<< dsh-windows-mcp <<<

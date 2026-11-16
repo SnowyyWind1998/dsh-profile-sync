@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hide built-in composer stats",
+    "description": "Hides the built-in activity and usage pills above the chat composer, leaving the cost-meter readout as the only statistic there.",
+    "detail": "docs/DETAIL.md"
+  }
+}
