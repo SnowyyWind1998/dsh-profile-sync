@@ -68,3 +68,11 @@
     reconnect: { enabled: true, initialDelayMs: 500, maxDelayMs: 30000, maxAttempts: 10 }
     env: { ANONYMIZED_TELEMETRY: "false", WINDOWS_MCP_DISABLE_FLASH: "1", WINDOWS_MCP_SCREENSHOT_SCALE: "0.75" }
 # <<< dsh-windows-mcp <<<
+
+# GitHub 集成：凭据统一走 gh CLI（Windows 凭据管理器），不在磁盘上留明文 token。
+# tokenSource 默认 auto，这里固定为 gh；autoCommit 保持关闭（写操作仍走审批门）。
+- id: dsh-github
+  name: '@perrylink/dsh-github'
+  config:
+    tokenSource: gh
+    autoCommit: false
