@@ -51,14 +51,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup.ps1
 ## 本机改了插件 / skills 后怎么同步回去
 
 ```powershell
-pwsh -File .\scripts\export.ps1     # 覆盖仓库中的 profile/ skills/ 并刷新 manifest
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\export.ps1   # 覆盖仓库中的 profile/ skills/ 并刷新 manifest
 git add -A; git commit -m "sync: 新增 xxx 插件"; git push
 ```
 
 想先看看差多少：
 
 ```powershell
-pwsh -File .\scripts\check.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\check.ps1
 ```
 
 ## 已同步的插件（14 个启用）
