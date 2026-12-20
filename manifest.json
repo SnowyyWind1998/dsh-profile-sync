@@ -8,6 +8,17 @@
                          "node":  "26.13.1",
                          "pnpm":  "global (PATH)"
                      },
+    "updatedAt":  "2026-12-20T23:25:22+08:00",
+    "updatedFrom":  {
+                        "os":  "macOS",
+                        "dshVersion":  "0.3.0-rc.4",
+                        "note":  "新增 @linxin666/dsh-ssh 0.4.32、dsh-plugin-screenshot-tool 1.0.2；原 Windows 基线保留"
+                    },
+    "compatibility":  {
+                          "minDshVersion":  ">=0.3.0-rc.4",
+                          "reason":  "@linxin666/dsh-ssh@0.4.32 需要 DSH >=0.3.0-rc.4",
+                          "builtinPackages":  "跟随目标机 DSH 实际安装版本，不在 profile 依赖中锁定"
+                      },
     "profile":  {
                     "files":  [
                                   "profile/cordis.patch.yml",
@@ -93,6 +104,18 @@
                                         "name":  "@perrylink/dsh-github",
                                         "version":  "0.7.34",
                                         "source":  "npm"
+                                    },
+                                    {
+                                        "name":  "@linxin666/dsh-ssh",
+                                        "version":  "0.4.32",
+                                        "source":  "npm",
+                                        "note":  "需要 DSH >=0.3.0-rc.4"
+                                    },
+                                    {
+                                        "name":  "dsh-plugin-screenshot-tool",
+                                        "version":  "1.0.2",
+                                        "source":  "npm",
+                                        "note":  "macOS 专用（原生区域截图）"
                                     }
                                 ],
                     "installedDisabled":  [
